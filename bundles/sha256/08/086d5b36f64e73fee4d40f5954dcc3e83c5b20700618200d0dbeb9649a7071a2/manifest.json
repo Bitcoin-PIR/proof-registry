@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "mediaType": "application/vnd.bitcoinpir.proof-bundle.v1+json",
+  "bundleId": "database-proof-v2/mainnet/delta-940611-948454-full-build-20260810",
+  "createdAt": "2026-08-10T13:29:15Z",
+  "subject": {
+    "kind": "database-proof-v2",
+    "network": "bitcoin-mainnet",
+    "identifiers": {
+      "dbId": 1,
+      "buildKind": "delta",
+      "fromHeight": 940611,
+      "height": 948454,
+      "fromBlockHash": "000000000000000000002c41243b3d74d135942031ef15f547bca1ce8f85eb99",
+      "blockHash": "00000000000000000001ef683c02c383315db7e917c69d20f79e05985560a4e4"
+    }
+  },
+  "producers": [
+    {
+      "repository": "https://github.com/Bitcoin-PIR/attested-builder",
+      "commit": "8d9d21a6be560236cb666269cf1f93a3de53bb1f",
+      "sourcePath": "builder/src/evidence.rs"
+    }
+  ],
+  "claims": {
+    "evidenceVersion": 2,
+    "evidenceMode": "full_build",
+    "evidenceFileSha256": "06f4ebe959aec371fc2ad35a7ee51b6ee2f02768ccef7e1f5896792a61bc382c",
+    "builderBinarySha256": "cf973a833f9b892743e451da4c2937c82865b12d8901c48ac4483b5e0696ba6f",
+    "paramsHashV2": "fe6f516696bafaa2226cc1bdc7888c7c69dd263a84817dd0f18cf8027123c45d",
+    "muhash": "cf4fc1f1dd400622a5b6f39eca7f764a30570c30cc668e04f00e8a3356c2a2ee",
+    "bucketSuperRoot": "e2ba2eee6788424309a95f771893d5401cc8e3ceec6188dc2708900e211a910a",
+    "onionSuperRoot": "f86baa3966a61cdcd70d8c0ad9bed233f591806eb351db2ae35ac0192a3fe997",
+    "onionTotalPackedEntries": 116030,
+    "onionIndexBinsPerTable": 965,
+    "onionChunkBinsPerTable": 4792,
+    "rootBundlePayloadSha256": "8cc8e7c20b13521df0060bf5c2bf547d827ac11af1aa49dcaa438a869a518362"
+  },
+  "artifacts": [
+    {
+      "path": "artifacts/all-artifacts.manifest.sha256",
+      "sha256": "8d40ca619c040ad925597b93ee11c9c7f2799402fe785b436fd16352a36495b4",
+      "size": 3374,
+      "mediaType": "text/plain",
+      "role": "all-artifacts-manifest"
+    },
+    {
+      "path": "artifacts/build-evidence.bin",
+      "sha256": "06f4ebe959aec371fc2ad35a7ee51b6ee2f02768ccef7e1f5896792a61bc382c",
+      "size": 522,
+      "mediaType": "application/octet-stream",
+      "role": "build-evidence-v2"
+    },
+    {
+      "path": "artifacts/build-evidence.sev-snp-report.bin",
+      "sha256": "25476442a39b01ad9440acff719310785e37702e09eaab13dd3f103b0d217f51",
+      "size": 1184,
+      "mediaType": "application/octet-stream",
+      "role": "sev-snp-report"
+    },
+    {
+      "path": "artifacts/build-summary.txt",
+      "sha256": "b5ce9cc7e682f030ad637886b791651b5302565e75e94d91742e37b5d652b353",
+      "size": 7848,
+      "mediaType": "text/plain",
+      "role": "producer-run-metadata"
+    },
+    {
+      "path": "artifacts/database.manifest.sha256",
+      "sha256": "f3116ba6569099339bd783294f59764f69dd467873da2a953e151ae8d11044ea",
+      "size": 3201,
+      "mediaType": "text/plain",
+      "role": "database-manifest"
+    },
+    {
+      "path": "artifacts/root-bundle-payload.bin",
+      "sha256": "8cc8e7c20b13521df0060bf5c2bf547d827ac11af1aa49dcaa438a869a518362",
+      "size": 1964,
+      "mediaType": "application/octet-stream",
+      "role": "root-bundle-payload"
+    },
+    {
+      "path": "artifacts/server-db/MANIFEST.toml",
+      "sha256": "047a5b6713bf0df29d9de308fb47ff757243e365a9818cf746f399bea457d00c",
+      "size": 2156,
+      "mediaType": "application/toml",
+      "role": "server-database-manifest"
+    }
+  ],
+  "dependencies": [],
+  "verificationProfiles": [
+    "bitcoinpir/database-proof-v2/full-build"
+  ]
+}

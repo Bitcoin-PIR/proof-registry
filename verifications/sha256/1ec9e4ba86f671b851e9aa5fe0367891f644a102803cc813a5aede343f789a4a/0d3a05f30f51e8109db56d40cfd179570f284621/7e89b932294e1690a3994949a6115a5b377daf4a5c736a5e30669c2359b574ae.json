@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "mediaType": "application/vnd.bitcoinpir.verification-record.v1+json",
+  "createdAt": "2026-08-11T13:56:28Z",
+  "bundleManifestSha256": "1ec9e4ba86f671b851e9aa5fe0367891f644a102803cc813a5aede343f789a4a",
+  "verificationProfile": "bitcoinpir/database-proof-v2/full-build",
+  "verifier": {
+    "repository": "https://github.com/Bitcoin-PIR/Bitcoin-PIR",
+    "commit": "0d3a05f30f51e8109db56d40cfd179570f284621",
+    "tool": "verify-proof-directory",
+    "toolSha256": "4f85cc9be1115a01e1a32105cabdacd3fda42f8e2e9c0aaf61252a69cd9bedf9"
+  },
+  "checks": [
+    {
+      "id": "db-proof-v2/all-artifacts-manifest-binding",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "7882d7916c1e7b7aa59d3bc0ecf1d7b68d251d08bd7678ffd22fa5e906f39cc7"
+    },
+    {
+      "id": "db-proof-v2/database-manifest-binding",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "d67923e995d061d21efd2892021aed06067323133186626d151cc97d994e14c7"
+    },
+    {
+      "id": "db-proof-v2/evidence-decode",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "3b9e38d5422e5a3983e5ab356d540f5fcb0ba8bc71992f6ae4f4d2916b9c3394"
+    },
+    {
+      "id": "db-proof-v2/report-data-binding",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "9fd1daa48952e41662630627115e092b0d4ccc758503d0e40e2dc551d83b513d"
+    },
+    {
+      "id": "db-proof-v2/root-payload-binding",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "a1902bd2173801b6af4a00533d633f8b4e27b48726267ecc4a63ccad4ec8ef78"
+    },
+    {
+      "id": "db-proof-v2/server-db-manifest-binding",
+      "required": true,
+      "outcome": "pass",
+      "exitCode": 0,
+      "evidenceSha256": "91421138ba94e44665bef2617af296b1c1847dea13c4df29b565012d1e0b74a6"
+    }
+  ],
+  "overallOutcome": "pass"
+}

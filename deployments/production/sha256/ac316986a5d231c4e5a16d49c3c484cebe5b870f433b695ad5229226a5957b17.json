@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "mediaType": "application/vnd.bitcoinpir.deployment-record.v1+json",
+  "createdAt": "2026-08-11T13:56:28Z",
+  "environment": "production",
+  "deployment": {
+    "kind": "measured-boot",
+    "identifier": "pir2-vpsbg-image-249-db1-full-build-v2-20260811"
+  },
+  "bundleManifestSha256": "086d5b36f64e73fee4d40f5954dcc3e83c5b20700618200d0dbeb9649a7071a2",
+  "verificationRecordSha256": "113a65205cac3d581ff4b0cc943fb35391a9ea588da1b0064c2493971a3ffb3e",
+  "consumer": {
+    "repository": "https://github.com/Bitcoin-PIR/Bitcoin-PIR",
+    "commit": "0d3a05f30f51e8109db56d40cfd179570f284621"
+  },
+  "runtimePins": [
+    {
+      "name": "unified-server-binary-sha256",
+      "sha256": "cc82574e3547eea5176f7ecd1813c9dc8b8cc247ab8cc20a0cde3837fc8de65d"
+    },
+    {
+      "name": "vpsbg-uki-sha256",
+      "sha256": "c4b0b9957572c355e2664ee1c3914fbb0d12eb6f5f93be8f12fc61ff90999f02"
+    }
+  ]
+}
